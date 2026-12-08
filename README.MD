@@ -1,8 +1,5 @@
 # Refresh Rate Switcher
 
-A lightweight Windows tray utility that automatically switches your primary display's refresh rate when you plug in or unplug your laptop—no external runtimes or background bloat required.
-
-<!-- Replace with your screenshot file -->
 ![Refresh Rate Switcher settings window](screenshot.png)
 
 ## Features
