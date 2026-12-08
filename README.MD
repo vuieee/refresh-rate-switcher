@@ -7,8 +7,6 @@
 >
 > **2. Keep the folder in place.** Startup and Start Menu shortcuts point directly to `RefreshRateSwitcher.ps1` in its current location. Extract or clone all files into a permanent folder before enabling **Run at startup** or **Show in Start Menu**.
 
-A lightweight Windows tray utility that automatically switches your primary display's refresh rate between plugged-in and battery power. It runs natively without third-party runtimes and stores settings locally as JSON.
-
 ![Refresh Rate Switcher settings window](screenshot.png)
 
 ## Included
